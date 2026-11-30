@@ -243,3 +243,14 @@ body.video-open {
         grid-template-columns: 1fr;
     }
 }
+
+/* PORTFOLIO BACKGROUND */
+
+body {
+    background-color: rgb(27, 27, 27);
+    background-image: url("../assets/images/bgrnd/Neon Wave Ribbons in a Dark Reflection.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
